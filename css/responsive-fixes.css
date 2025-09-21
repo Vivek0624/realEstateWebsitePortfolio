@@ -1,0 +1,188 @@
+/* Responsive Design Improvements */
+
+/* Mobile-first approach */
+@media (max-width: 480px) {
+  /* Navigation improvements */
+  .navigation__button {
+    top: 2rem;
+    right: 2rem;
+    height: 6rem;
+    width: 6rem;
+  }
+  
+  .navigation__background {
+    top: 2.5rem;
+    right: 2.5rem;
+    height: 5rem;
+    width: 5rem;
+  }
+  
+  /* Header optimizations */
+  .header__logo {
+    height: 6rem;
+    margin-left: 0.5rem;
+  }
+  
+  .header__logo-box {
+    top: 2rem;
+    left: 1rem;
+  }
+  
+  /* Typography scaling */
+  .heading-primary--main {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+  
+  .heading-secondary {
+    font-size: 180%;
+    margin-bottom: 2rem;
+  }
+  
+  /* Button improvements */
+  .btn {
+    padding: 1.2rem 2.5rem;
+    font-size: 1.4rem;
+  }
+  
+  /* Gallery optimizations */
+  .boxxx {
+    grid-template-columns: 1fr;
+    grid-gap: 0.5rem;
+    margin-bottom: 5rem;
+  }
+  
+  .gallery-item .image img {
+    transition: none;
+  }
+  
+  /* Contact form improvements */
+  .contactFill__form {
+    grid-template-columns: 1fr;
+    grid-gap: 15px;
+  }
+  
+  .contactFill__form .full {
+    grid-column: 1;
+  }
+  
+  /* Footer improvements */
+  .footer__nav--links {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    text-align: center;
+  }
+  
+  /* Social navigation */
+  .whatsappNav,
+  .instagramNav {
+    height: 4.5rem;
+    width: 4.5rem;
+    bottom: 2%;
+  }
+  
+  .whatsappNav i,
+  .instagramNav i {
+    font-size: 3.5rem;
+  }
+  
+  .instagramNav {
+    bottom: 10%;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 481px) and (max-width: 768px) {
+  .boxxx {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 25rem 25rem;
+  }
+  
+  .contactFill__form {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer__nav--links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 1200px) {
+  .boxxx {
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 35rem 35rem;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .header__logo,
+  .gallery-item .image img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Landscape mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+  .header {
+    min-height: 100vh;
+  }
+  
+  .heading-primary--main {
+    font-size: 2rem;
+  }
+  
+  .btn {
+    padding: 0.8rem 2rem;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .btn:hover,
+  .gallery-item:hover .image img,
+  .features-box:hover {
+    transform: none;
+  }
+  
+  .btn:active {
+    transform: scale(0.95);
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  .swiper,
+  .carousel-item,
+  .gallery-item .image img {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .contactFill__form--input,
+  .contactFill__form textarea {
+    background-color: #374151;
+    color: #f9fafb;
+    border-color: #4b5563;
+  }
+  
+  .alert-success {
+    background-color: #064e3b;
+    color: #a7f3d0;
+  }
+  
+  .alert-error {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+  }
+}

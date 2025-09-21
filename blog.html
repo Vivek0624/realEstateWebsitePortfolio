@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Blog - Premium Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/blog.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="navigation">
+        <input type="checkbox" class="navigation__checkbox" id="navi-toggle">
+        <label for="navi-toggle" class="navigation__button">
+            <span class="navigation__icon">&nbsp;</span>
+        </label>
+        <div class="navigation__background">&nbsp;</div>
+        <nav class="navigation__nav">
+            <ul class="navigation__list">
+                <li class="navigation__item"><a href="index.html" class="navigation__link"><span>01</span>Home</a></li>
+                <li class="navigation__item"><a href="properties.html" class="navigation__link"><span>02</span>Properties</a></li>
+                <li class="navigation__item"><a href="about.html" class="navigation__link"><span>03</span>About</a></li>
+                <li class="navigation__item"><a href="blog.html" class="navigation__link"><span>04</span>Blog</a></li>
+                <li class="navigation__item"><a href="contact.html" class="navigation__link"><span>05</span>Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Real Estate Insights</h1>
+                <p>Stay updated with the latest market trends, investment tips, and property news</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All Posts</button>
+                <button class="category-btn" data-category="market-trends">Market Trends</button>
+                <button class="category-btn" data-category="investment-tips">Investment Tips</button>
+                <button class="category-btn" data-category="buying-guide">Buying Guide</button>
+                <button class="category-btn" data-category="news">News</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="featured-post">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=400&fit=crop" alt="Real Estate Market 2024">
+                    <div class="featured-badge">Featured</div>
+                </div>
+                <div class="featured-text">
+                    <div class="post-meta">
+                        <span class="post-category">Market Trends</span>
+                        <span class="post-date">December 15, 2024</span>
+                    </div>
+                    <h2>Real Estate Market Outlook for 2024: What Buyers and Sellers Need to Know</h2>
+                    <p>The real estate market continues to evolve with changing interest rates, inventory levels, and buyer preferences. Our comprehensive analysis reveals key trends that will shape the market in 2024.</p>
+                    <a href="#" class="btn btn--primary">Read Full Article</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts">
+        <div class="container">
+            <div class="posts-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card" data-category="investment-tips">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=250&fit=crop" alt="Investment Tips">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Investment Tips</span>
+                            <span class="post-date">December 10, 2024</span>
+                        </div>
+                        <h3>5 Smart Real Estate Investment Strategies for 2024</h3>
+                        <p>Discover proven investment strategies that can help you build wealth through real estate in today's market conditions.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">John Smith</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 1.2k</span>
+                                <span><i class="fas fa-heart"></i> 89</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" data-category="buying-guide">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&h=250&fit=crop" alt="First Time Buyer">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Buying Guide</span>
+                            <span class="post-date">December 8, 2024</span>
+                        </div>
+                        <h3>First-Time Home Buyer's Complete Guide</h3>
+                        <p>Everything you need to know about buying your first home, from pre-approval to closing day.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">Sarah Johnson</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 2.1k</span>
+                                <span><i class="fas fa-heart"></i> 156</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" data-category="market-trends">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&h=250&fit=crop" alt="Market Analysis">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Market Trends</span>
+                            <span class="post-date">December 5, 2024</span>
+                        </div>
+                        <h3>Housing Market Analysis: Regional Price Trends</h3>
+                        <p>A deep dive into regional housing markets and what the data tells us about future price movements.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">Mike Davis</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 987</span>
+                                <span><i class="fas fa-heart"></i> 67</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card" data-category="news">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400&h=250&fit=crop" alt="Real Estate News">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">News</span>
+                            <span class="post-date">December 3, 2024</span>
+                        </div>
+                        <h3>New Mortgage Regulations: What You Need to Know</h3>
+                        <p>Recent changes in mortgage regulations and how they might affect your home buying or refinancing plans.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">John Smith</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 1.5k</span>
+                                <span><i class="fas fa-heart"></i> 92</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card" data-category="investment-tips">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=250&fit=crop" alt="Rental Property">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Investment Tips</span>
+                            <span class="post-date">December 1, 2024</span>
+                        </div>
+                        <h3>Rental Property Investment: Maximizing Your ROI</h3>
+                        <p>Learn how to choose the right rental properties and manage them effectively for maximum returns.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">Sarah Johnson</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 834</span>
+                                <span><i class="fas fa-heart"></i> 45</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card" data-category="buying-guide">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400&h=250&fit=crop" alt="Home Inspection">
+                        <div class="blog-overlay">
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Buying Guide</span>
+                            <span class="post-date">November 28, 2024</span>
+                        </div>
+                        <h3>Home Inspection Checklist: What to Look For</h3>
+                        <p>A comprehensive guide to home inspections and red flags that could save you thousands of dollars.</p>
+                        <div class="post-footer">
+                            <div class="author-info">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=35&h=35&fit=crop" alt="Author" class="author-avatar">
+                                <span class="author-name">Mike Davis</span>
+                            </div>
+                            <div class="post-stats">
+                                <span><i class="fas fa-eye"></i> 1.8k</span>
+                                <span><i class="fas fa-heart"></i> 134</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="btn btn--primary load-more-btn">Load More Posts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Updated with Market Insights</h2>
+                    <p>Subscribe to our newsletter and get the latest real estate trends, investment tips, and market analysis delivered to your inbox.</p>
+                </div>
+                <div class="subscription-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit">Subscribe</button>
+                        </div>
+                        <p class="form-note">We respect your privacy. Unsubscribe at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__nav">
+            <div class="footer__nav--text">
+                <p>&copy; 2024 Premium Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/blog.js"></script>
+</body>
+</html>

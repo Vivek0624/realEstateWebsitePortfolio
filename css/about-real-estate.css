@@ -1,0 +1,343 @@
+/* About Page Real Estate Styles */
+
+/* Company Stats */
+.company-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.company-stats .stat-item {
+    text-align: center;
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.company-stats .stat-item h3 {
+    font-size: 2.5rem;
+    color: #ff6b6b;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.company-stats .stat-item p {
+    color: #666;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Vision Mission Values */
+.vision-mission {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.vm-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.vm-item:hover {
+    transform: translateY(-3px);
+}
+
+.vm-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.vm-item h3 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.vm-item p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Team Enhancements */
+.teamCard {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-bio {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.5rem;
+    line-height: 1.4;
+}
+
+.teamContentBx p:first-of-type {
+    color: #ff6b6b;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Why Choose Us Section */
+.why-choose-us {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.reason-item {
+    text-align: center;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reason-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.reason-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: white;
+    font-size: 1.8rem;
+}
+
+.reason-item h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.reason-item p {
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Achievements Section */
+.achievements {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.achievement-item {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.achievement-item:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.achievement-item i {
+    font-size: 2.5rem;
+    color: #ffd700;
+    margin-bottom: 1rem;
+}
+
+.achievement-item h4 {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Story Section Enhancements */
+.story__text h3 {
+    color: white;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+
+.story__text p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .company-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .company-stats .stat-item h3 {
+        font-size: 2rem;
+    }
+    
+    .vm-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .vm-icon {
+        margin: 0 auto 1rem;
+    }
+    
+    .why-choose-us {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .achievements {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .reason-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    
+    .achievement-item i {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .company-stats .stat-item {
+        padding: 1rem;
+    }
+    
+    .company-stats .stat-item h3 {
+        font-size: 1.8rem;
+    }
+    
+    .vm-item {
+        padding: 1rem;
+    }
+    
+    .reason-item {
+        padding: 1.5rem;
+    }
+    
+    .achievement-item {
+        padding: 1.5rem;
+    }
+    
+    .story__text p {
+        font-size: 1rem;
+    }
+}
+
+/* Animation Classes */
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scale-in {
+    animation: scaleIn 0.5s ease-out;
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Hover Effects */
+.vm-item:hover .vm-icon {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.reason-item:hover .reason-icon {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* Loading States */
+.skeleton-loader {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 4px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navigation,
+    .mainSocilaNav,
+    .whatsapp-float,
+    .cta,
+    .bg-video {
+        display: none;
+    }
+    
+    .company-stats,
+    .why-choose-us,
+    .achievements {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .vm-item,
+    .reason-item,
+    .achievement-item {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+    }
+}

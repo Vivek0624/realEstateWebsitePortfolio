@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Explore our premium real estate projects - residential and commercial properties with modern amenities and prime locations"
+    />
+    <meta
+      name="keywords"
+      content="real estate projects, residential properties, commercial properties, apartments, villas"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="vendors/bootstrap/bootstrap.min.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="img/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/real-estate.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/footer-professional.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;1,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Our Projects - Premium Real Estate</title>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <div class="navigation">
+      <input type="checkbox" class="navigation__checkbox" id="navi-toggle" />
+      <label for="navi-toggle" class="navigation__button">
+        <span class="navigation__icon">&nbsp;</span>
+      </label>
+      <div class="navigation__background">&nbsp;</div>
+      <nav class="navigation__nav">
+        <ul class="navigation__list">
+          <li class="navigation__item">
+            <span class="navigation__link"><span>01</span>Home</span>
+          </li>
+          <li class="navigation__item">
+            <span class="navigation__link"><span>02</span>Projects</span>
+          </li>
+          <li class="navigation__item">
+            <span class="navigation__link"><span>03</span>Blog</span>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Header -->
+    <header class="projects-header">
+      <div class="header-content">
+        <h1>Our Premium Projects</h1>
+        <p>
+          Discover exceptional real estate opportunities with modern amenities
+          and prime locations
+        </p>
+        <div class="header-filters">
+          <button class="filter-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" data-filter="residential">
+            Residential
+          </button>
+          <button class="filter-btn" data-filter="commercial">
+            Commercial
+          </button>
+          <button class="filter-btn" data-filter="ongoing">Ongoing</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Interactive Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title">Project Locations</h2>
+        <div class="map-container">
+          <div id="projectMap" class="project-map"></div>
+          <div class="map-legend">
+            <div class="legend-item">
+              <span class="legend-marker ongoing"></span>
+              <span>Ongoing Projects</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-marker completed"></span>
+              <span>Completed Projects</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-marker upcoming"></span>
+              <span>Upcoming Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-grid">
+      <div class="container">
+        <!-- Project 1 -->
+        <div class="project-card" data-category="residential ongoing">
+          <div class="project-image">
+            <img
+              src="https://picsum.photos/400/300?random=project-1"
+              alt="Premium Heights"
+              loading="lazy"
+            />
+            <div class="project-status ongoing">Ongoing</div>
+            <div class="project-overlay">
+              <button class="btn-360">
+                <i class="fas fa-eye"></i> 360° Tour
+              </button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Premium Heights</h3>
+            <p class="project-location">
+              <i class="fas fa-map-marker-alt"></i> Bandra West, Mumbai
+            </p>
+            <p class="project-description">
+              Luxury 2 & 3 BHK apartments with modern amenities and stunning
+              city views
+            </p>
+
+            <div class="project-details">
+              <div class="detail-item">
+                <span class="detail-label">Price Range:</span>
+                <span class="detail-value">₹1.2 - 2.5 Cr</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Area:</span>
+                <span class="detail-value">850 - 1200 sq ft</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Possession:</span>
+                <span class="detail-value">Dec 2024</span>
+              </div>
+            </div>
+
+            <div class="project-amenities">
+              <span class="amenity-tag"
+                ><i class="fas fa-swimming-pool"></i> Pool</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-dumbbell"></i> Gym</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-car"></i> Parking</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-shield-alt"></i> Security</span
+              >
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn--pink">View Details</button>
+              <button class="btn btn--outline">Download Brochure</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="commercial completed">
+          <div class="project-image">
+            <img
+              src="https://picsum.photos/400/300?random=project-2"
+              alt="Business Plaza"
+              loading="lazy"
+            />
+            <div class="project-status completed">Completed</div>
+            <div class="project-overlay">
+              <button class="btn-360">
+                <i class="fas fa-eye"></i> 360° Tour
+              </button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Business Plaza</h3>
+            <p class="project-location">
+              <i class="fas fa-map-marker-alt"></i> Andheri East, Mumbai
+            </p>
+            <p class="project-description">
+              Premium commercial spaces perfect for offices and retail outlets
+            </p>
+
+            <div class="project-details">
+              <div class="detail-item">
+                <span class="detail-label">Price Range:</span>
+                <span class="detail-value">₹80L - 3 Cr</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Area:</span>
+                <span class="detail-value">400 - 2000 sq ft</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Status:</span>
+                <span class="detail-value">Ready to Move</span>
+              </div>
+            </div>
+
+            <div class="project-amenities">
+              <span class="amenity-tag"
+                ><i class="fas fa-elevator"></i> Lift</span
+              >
+              <span class="amenity-tag"><i class="fas fa-wifi"></i> WiFi</span>
+              <span class="amenity-tag"
+                ><i class="fas fa-car"></i> Parking</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-coffee"></i> Cafeteria</span
+              >
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn--pink">View Details</button>
+              <button class="btn btn--outline">Download Brochure</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="residential ongoing">
+          <div class="project-image">
+            <img
+              src="https://picsum.photos/400/300?random=project-3"
+              alt="Garden Residency"
+              loading="lazy"
+            />
+            <div class="project-status ongoing">Ongoing</div>
+            <div class="project-overlay">
+              <button class="btn-360">
+                <i class="fas fa-eye"></i> 360° Tour
+              </button>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Garden Residency</h3>
+            <p class="project-location">
+              <i class="fas fa-map-marker-alt"></i> Thane West, Mumbai
+            </p>
+            <p class="project-description">
+              Spacious 1, 2 & 3 BHK homes surrounded by lush greenery
+            </p>
+
+            <div class="project-details">
+              <div class="detail-item">
+                <span class="detail-label">Price Range:</span>
+                <span class="detail-value">₹65L - 1.8 Cr</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Area:</span>
+                <span class="detail-value">600 - 1100 sq ft</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Possession:</span>
+                <span class="detail-value">Mar 2025</span>
+              </div>
+            </div>
+
+            <div class="project-amenities">
+              <span class="amenity-tag"
+                ><i class="fas fa-tree"></i> Garden</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-child"></i> Kids Play</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-running"></i> Jogging</span
+              >
+              <span class="amenity-tag"
+                ><i class="fas fa-home"></i> Clubhouse</span
+              >
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn--pink">View Details</button>
+              <button class="btn btn--outline">Download Brochure</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div class="modal fade" id="projectModal" tabindex="-1">
+      <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="projectModalTitle">Project Details</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="project-detail-content">
+              <!-- Project Gallery -->
+              <div class="project-gallery">
+                <div
+                  id="projectCarousel"
+                  class="carousel slide"
+                  data-bs-ride="carousel"
+                >
+                  <div class="carousel-inner" id="projectImages">
+                    <!-- Images will be loaded dynamically -->
+                  </div>
+                  <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#projectCarousel"
+                    data-bs-slide="prev"
+                  >
+                    <span class="carousel-control-prev-icon"></span>
+                  </button>
+                  <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#projectCarousel"
+                    data-bs-slide="next"
+                  >
+                    <span class="carousel-control-next-icon"></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Project Info Tabs -->
+              <div class="project-tabs">
+                <ul class="nav nav-tabs" id="projectTabs">
+                  <li class="nav-item">
+                    <a
+                      class="nav-link active"
+                      data-bs-toggle="tab"
+                      href="#overview"
+                      >Overview</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="tab" href="#floorplan"
+                      >Floor Plans</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="tab" href="#amenities"
+                      >Amenities</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="tab" href="#pricing"
+                      >Pricing</a
+                    >
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" data-bs-toggle="tab" href="#location"
+                      >Location</a
+                    >
+                  </li>
+                </ul>
+
+                <div class="tab-content">
+                  <div class="tab-pane fade show active" id="overview">
+                    <div id="projectOverview">
+                      <!-- Content loaded dynamically -->
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="floorplan">
+                    <div id="projectFloorplan">
+                      <!-- Floor plans loaded dynamically -->
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="amenities">
+                    <div id="projectAmenities">
+                      <!-- Amenities loaded dynamically -->
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="pricing">
+                    <div id="projectPricing">
+                      <!-- Pricing table loaded dynamically -->
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="location">
+                    <div id="projectLocation">
+                      <!-- Location map loaded dynamically -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn--outline">
+              Download Brochure
+            </button>
+            <button type="button" class="btn btn--pink">
+              Book Site Visit
+            </button>
+            <button type="button" class="btn btn--green">
+              WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 360° Tour Modal -->
+    <div class="modal fade" id="tour360Modal" tabindex="-1">
+      <div class="modal-dialog modal-fullscreen">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">360° Virtual Tour</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body p-0">
+            <div id="tour360Container">
+              <!-- 360° tour will be embedded here -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <h1>Interested in Our Projects?<br />Let's Discuss Your Requirements</h1>
+      <div class="cta-buttons-group">
+        <button class="btn btn--pink btn--animated">Schedule Meeting</button>
+        <button class="btn btn--white btn--animated">Call Now</button>
+        <button class="btn btn--green btn--animated">WhatsApp</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__container">
+        <div class="footer__content">
+          <div class="footer__brand">
+            <img
+              src="https://via.placeholder.com/180x60/ffffff/ff6b6b?text=PREMIUM+REAL+ESTATE"
+              alt="Premium Real Estate"
+              class="footer__logo"
+            />
+            <p class="footer__description">
+              Your trusted partner in real estate investment. We deliver premium
+              properties with legal documentation, clear titles, and exceptional
+              customer service.
+            </p>
+
+          </div>
+
+          <div class="footer__section">
+            <h4>Quick Links</h4>
+            <ul class="footer__links">
+              <li><i class="fas fa-home"></i>Home</li>
+              <li><i class="fas fa-building"></i>Projects</li>
+              <li><i class="fas fa-blog"></i>Blog</li>
+            </ul>
+          </div>
+
+          <div class="footer__section">
+            <h4>Services</h4>
+            <ul class="footer__links">
+              <li><i class="fas fa-calculator"></i>EMI Calculator</li>
+              <li><i class="fas fa-chart-line"></i>Investment Planning</li>
+              <li><i class="fas fa-file-contract"></i>Legal Assistance</li>
+              <li><i class="fas fa-university"></i>Loan Assistance</li>
+              <li><i class="fas fa-map-marked-alt"></i>Site Visits</li>
+            </ul>
+          </div>
+
+          <div class="footer__section">
+            <h4>Contact Info</h4>
+            <div class="footer__contact-info">
+              <div class="footer__contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+91 XXXX-XXX-XXX</span>
+              </div>
+              <div class="footer__contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>info@premiumrealestate.com</span>
+              </div>
+              <div class="footer__contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Mumbai, Maharashtra, India</span>
+              </div>
+              <div class="footer__contact-item">
+                <i class="fas fa-clock"></i>
+                <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">
+            © <span id="currentYear"></span> Premium Real Estate. All Rights
+            Reserved.
+          </p>
+          <div class="footer__legal">
+            <span>Privacy Policy</span>
+            <span>Terms of Service</span>
+            <span>RERA Compliance</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+
+
+    <!-- Scripts -->
+    <script src="js/utils.js"></script>
+    <script src="js/real-estate.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="vendors/bootstrap/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Google Maps API -->
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"
+    ></script>
+
+    <script>
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+    </script>
+  </body>
+</html>

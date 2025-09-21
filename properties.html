@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties - Premium Real Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="navigation">
+        <input type="checkbox" class="navigation__checkbox" id="navi-toggle">
+        <label for="navi-toggle" class="navigation__button">
+            <span class="navigation__icon">&nbsp;</span>
+        </label>
+        <div class="navigation__background">&nbsp;</div>
+        <nav class="navigation__nav">
+            <ul class="navigation__list">
+                <li class="navigation__item"><a href="index.html" class="navigation__link"><span>01</span>Home</a></li>
+                <li class="navigation__item"><a href="properties.html" class="navigation__link"><span>02</span>Properties</a></li>
+                <li class="navigation__item"><a href="about.html" class="navigation__link"><span>03</span>About</a></li>
+                <li class="navigation__item"><a href="contact.html" class="navigation__link"><span>04</span>Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Properties Header -->
+    <section class="projects-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Our Properties</h1>
+                <p>Discover your perfect home from our curated collection of premium properties</p>
+                <div class="header-filters">
+                    <button class="filter-btn active" data-filter="all">All Properties</button>
+                    <button class="filter-btn" data-filter="residential">Residential</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button class="filter-btn" data-filter="luxury">Luxury</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Grid -->
+    <section class="projects-grid">
+        <div class="container">
+            <!-- Property 1 -->
+            <div class="project-card" data-category="residential luxury">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=400&h=300&fit=crop" alt="Luxury Villa">
+                    <div class="project-status luxury">For Sale</div>
+                    <div class="project-overlay">
+                        <button class="btn-360" onclick="open360Tour('villa1')">360° Tour</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Luxury Villa</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Beverly Hills, CA</p>
+                    <p class="project-description">Stunning 5-bedroom villa with panoramic city views, infinity pool, and modern amenities.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Price:</span>
+                            <span class="detail-value">$2,500,000</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bedrooms:</span>
+                            <span class="detail-value">5</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bathrooms:</span>
+                            <span class="detail-value">4</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Area:</span>
+                            <span class="detail-value">4,500 sq ft</span>
+                        </div>
+                    </div>
+
+                    <div class="project-amenities">
+                        <span class="amenity-tag"><i class="fas fa-swimming-pool"></i> Pool</span>
+                        <span class="amenity-tag"><i class="fas fa-car"></i> Garage</span>
+                        <span class="amenity-tag"><i class="fas fa-tree"></i> Garden</span>
+                        <span class="amenity-tag"><i class="fas fa-dumbbell"></i> Gym</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn--pink" onclick="contactWhatsApp('villa1')">Contact Agent</button>
+                        <button class="btn btn--white" onclick="downloadBrochure('villa1')">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="project-card" data-category="residential">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=400&h=300&fit=crop" alt="Modern Apartment">
+                    <div class="project-status ongoing">For Rent</div>
+                    <div class="project-overlay">
+                        <button class="btn-360" onclick="open360Tour('apartment1')">360° Tour</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Modern Apartment</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Downtown, NYC</p>
+                    <p class="project-description">Contemporary 2-bedroom apartment in the heart of the city with stunning skyline views.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Rent:</span>
+                            <span class="detail-value">$3,500/month</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bedrooms:</span>
+                            <span class="detail-value">2</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bathrooms:</span>
+                            <span class="detail-value">2</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Area:</span>
+                            <span class="detail-value">1,200 sq ft</span>
+                        </div>
+                    </div>
+
+                    <div class="project-amenities">
+                        <span class="amenity-tag"><i class="fas fa-wifi"></i> WiFi</span>
+                        <span class="amenity-tag"><i class="fas fa-snowflake"></i> AC</span>
+                        <span class="amenity-tag"><i class="fas fa-elevator"></i> Elevator</span>
+                        <span class="amenity-tag"><i class="fas fa-shield-alt"></i> Security</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn--pink" onclick="contactWhatsApp('apartment1')">Contact Agent</button>
+                        <button class="btn btn--white" onclick="downloadBrochure('apartment1')">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="project-card" data-category="commercial">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop" alt="Office Building">
+                    <div class="project-status completed">Available</div>
+                    <div class="project-overlay">
+                        <button class="btn-360" onclick="open360Tour('office1')">360° Tour</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Premium Office Space</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Business District, SF</p>
+                    <p class="project-description">Modern office space perfect for growing businesses with flexible layouts and premium amenities.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Price:</span>
+                            <span class="detail-value">$45/sq ft</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Floors:</span>
+                            <span class="detail-value">3</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Parking:</span>
+                            <span class="detail-value">50 spaces</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Area:</span>
+                            <span class="detail-value">15,000 sq ft</span>
+                        </div>
+                    </div>
+
+                    <div class="project-amenities">
+                        <span class="amenity-tag"><i class="fas fa-coffee"></i> Cafeteria</span>
+                        <span class="amenity-tag"><i class="fas fa-car"></i> Parking</span>
+                        <span class="amenity-tag"><i class="fas fa-wifi"></i> High-Speed Internet</span>
+                        <span class="amenity-tag"><i class="fas fa-shield-alt"></i> 24/7 Security</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn--pink" onclick="contactWhatsApp('office1')">Contact Agent</button>
+                        <button class="btn btn--white" onclick="downloadBrochure('office1')">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="project-card" data-category="residential">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=400&h=300&fit=crop" alt="Family Home">
+                    <div class="project-status ongoing">For Sale</div>
+                    <div class="project-overlay">
+                        <button class="btn-360" onclick="open360Tour('family1')">360° Tour</button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Family Home</h3>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> Suburban Area, TX</p>
+                    <p class="project-description">Perfect family home with spacious rooms, large backyard, and excellent school district.</p>
+                    
+                    <div class="project-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Price:</span>
+                            <span class="detail-value">$650,000</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bedrooms:</span>
+                            <span class="detail-value">4</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Bathrooms:</span>
+                            <span class="detail-value">3</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Area:</span>
+                            <span class="detail-value">2,800 sq ft</span>
+                        </div>
+                    </div>
+
+                    <div class="project-amenities">
+                        <span class="amenity-tag"><i class="fas fa-tree"></i> Large Yard</span>
+                        <span class="amenity-tag"><i class="fas fa-car"></i> 2-Car Garage</span>
+                        <span class="amenity-tag"><i class="fas fa-graduation-cap"></i> Near Schools</span>
+                        <span class="amenity-tag"><i class="fas fa-home"></i> Family Room</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <button class="btn btn--pink" onclick="contactWhatsApp('family1')">Contact Agent</button>
+                        <button class="btn btn--white" onclick="downloadBrochure('family1')">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 360 Tour Modal -->
+    <div class="modal fade" id="tour360Modal" tabindex="-1">
+        <div class="modal-dialog modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">360° Virtual Tour</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div id="tour360Container">
+                        <p>Loading virtual tour...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__nav">
+            <div class="footer__nav--text">
+                <p>&copy; 2024 Premium Real Estate. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/real-estate.js"></script>
+</body>
+</html>
